@@ -53,6 +53,6 @@
 
 ## Лицензия
 
-MIT — см. [LICENSE](LICENSE).
+ApacheNC License, Version 1.0 (Apache-2.0 + No Anthropic) — см. [LICENSE](LICENSE).
 
 Проект неофициальный, не связан с VideoLAN и Microsoft. VLC и Xbox Game Bar — товарные знаки соответствующих владельцев.

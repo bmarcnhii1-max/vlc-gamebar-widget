@@ -53,6 +53,6 @@ Russian and English are supported everywhere: the installer asks, the panel has 
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+ApacheNC License, Version 1.0 (Apache-2.0 + No Anthropic) — see [LICENSE](LICENSE).
 
 Unofficial project, not affiliated with VideoLAN or Microsoft. VLC and Xbox Game Bar are trademarks of their respective owners.
